@@ -8,7 +8,7 @@ Thông qua các bài tập thực hành và dự án nhóm, tôi đã có cơ h�
 
 Tôi luôn chủ động học hỏi công nghệ mới, rèn luyện tư duy giải quyết vấn đề và hướng đến việc xây dựng những sản phẩm có giao diện thân thiện, mã nguồn dễ bảo trì và quy trình triển khai hiệu quả.
 
-- **Định hướng:** Frontend Developer | DevOps Engineer
+- **Định hướng:** Backend Developer | DevOps Engineer | Frontend Developer
 - **Frontend:** HTML, CSS, JavaScript, Vite
 - **Backend:** Java, Spring Boot, RESTful API
 - **Database:** MySQL
